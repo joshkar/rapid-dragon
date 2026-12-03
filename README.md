@@ -45,6 +45,7 @@ Grab the build for your machine from the [**Releases**](../../releases/latest) p
 | Windows — 64-bit (most PCs) | the `…-win.zip` |
 | Windows — ARM64 | the `…-arm64-win.zip` |
 | macOS — Apple Silicon | the `…-arm64-mac.zip` |
+| macOS — Intel | the `…-mac.zip` |
 
 Unzip and run. Builds aren't code-signed yet, so the first launch needs a nudge: on Windows, SmartScreen → *More info → Run anyway*; on macOS, right-click → *Open* (or `xattr -cr Rapid Dragon.app`).
 
